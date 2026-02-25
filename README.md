@@ -40,18 +40,6 @@ Maven
 
 Lombok
 
-📂 Project Structure
-com.example.learning_plateform
-│
-├── config          → Swagger & CORS configuration
-├── controller      → REST Controllers
-├── dto             → Request/Response DTOs
-├── exception       → Global Exception Handling
-├── model           → JPA Entities
-├── repository      → JPA Repositories
-├── security        → JWT + Security Config
-├── service         → Business Logic Layer
-└── LearningPlateformApplication.java
 🔐 Authentication & Authorization
 
 This project uses:
